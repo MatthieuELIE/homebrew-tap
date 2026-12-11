@@ -1,14 +1,15 @@
 class Glog < Formula
   desc "Read-only, coloured git log graph for the terminal"
   homepage "https://github.com/MatthieuELIE/glog"
-  url "https://github.com/MatthieuELIE/glog/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "45ed517adb0e9adc6fea1d10898930eac144be015e93cf24e90bbe13920e4b41"
+  url "https://github.com/MatthieuELIE/glog/releases/download/v0.1.4/glog-v0.1.4-aarch64-apple-darwin.tar.gz"
+  sha256 "cc57f5b20f9dabd3e8c15eef862781ccac8d24bffcbaa2b7ea7a6197aadbdbae"
   license "MIT"
 
-  depends_on "rust" => :build
+  depends_on arch: :arm64
+  depends_on :macos
 
   def install
-    system "cargo", "install", *std_cargo_args
+    bin.install "glog"
   end
 
   test do

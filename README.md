@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew formulae for my command-line tools. Each one builds from the source of its release tag, so Homebrew installs Rust as a build dependency.
+Homebrew formulae for my command-line tools. Each one installs the binary attached to the project's GitHub release, built for macOS on Apple Silicon only.
 
 | Formula | What it is |
 | ------- | ---------- |
