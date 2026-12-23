@@ -4,7 +4,7 @@ Homebrew formulae for my command-line tools. Each one installs the binary attach
 
 | Formula | What it is |
 | ------- | ---------- |
-| `todo` | A small [todo.txt](https://github.com/todotxt/todo.txt) editor: a command line and a full-screen list ([rust-todo](https://github.com/MatthieuELIE/rust-todo)) |
+| `todo` | A small [todo.txt](https://github.com/todotxt/todo.txt) editor: a command line and a full-screen list ([todo](https://github.com/MatthieuELIE/todo)) |
 | `glog` | A read-only, coloured git log graph for the terminal ([glog](https://github.com/MatthieuELIE/glog)) |
 
 ## Install
